@@ -44,9 +44,9 @@ My experience spans enterprise application modernisation, education platforms, w
 
 > I don't see software engineering as an isolated coding function. Good engineering connects technology to people, processes and measurable business outcomes.
 
-## 🧭 Experience
+## Experience
 
-### Technical Consultant — Fintech & Trading Systems | Deriv
+### Technical Consultant — Fintech & Trading Systems | *****
 
 - Build and support TypeScript backend-for-frontend services and service integrations.
 - Work with event-driven and asynchronous architectures using **Kafka, Azure Service Bus and Azure Functions**.
@@ -70,7 +70,7 @@ My experience spans enterprise application modernisation, education platforms, w
 
 Worked with a small team on web products and business-facing software, including a booking SaaS built with **Node.js and React**. Worked directly with requirements and balanced delivery with maintainability.
 
-## 🏗️ Selected work
+## Selected work
 
 Some professional work is not publicly available. I describe that work at a high level without exposing proprietary implementation details.
 
@@ -100,7 +100,7 @@ Modernised legacy business applications and workflows using .NET and modern web 
 
 Experience contributing to systems where throughput, reliability, observability and operational response are essential: event-driven integrations, TypeScript services, Kafka, Azure Service Bus, Azure Functions, production troubleshooting, L3 support and operational documentation.
 
-## 🧰 Technical toolkit
+## Technical toolkit
 
 Technologies I've used across professional work, projects and engineering practice. The right tool depends on the problem.
 
@@ -119,7 +119,7 @@ Technologies I've used across professional work, projects and engineering practi
 | **Delivery & operations** | Azure DevOps, GitHub Actions, CI/CD, testing, release management, production support |
 | **Data engineering** | SQL, Python, dbt Core, Databricks |
 
-## 📊 GitHub at a glance
+## GitHub at a glance
 
 <div align="center">
 
@@ -159,7 +159,7 @@ Technologies I've used across professional work, projects and engineering practi
 
 <sub></sub>
 
-## 🎓 Education
+## Education
 
 **WeThinkCode_** · IT: Systems Development, Minor in Data Engineering  
 *September 2023 – December 2024*
@@ -168,17 +168,17 @@ Technologies I've used across professional work, projects and engineering practi
 - **4.0 GPA · NQF Level 5.**
 - Practical work across software engineering, data engineering, databases, collaborative development and problem-solving.
 
-## 🤝 Mentorship & community
+## Mentorship & community
 
 - Mentor junior engineers and support peer learning.
 - Previously supported WeThinkCode_ bootcamp activities, including workstation setup, structured workflows and peer-to-peer learning.
 - Interested in making engineering knowledge more accessible through practical explanations, documentation and useful tools.
 
-## 🔭 Engineering interests
+## Engineering interests
 
 Distributed systems · Event-driven architecture · High-throughput backend services · Cloud architecture · Infrastructure automation · Enterprise modernisation · AI-enabled products · Workflow automation · Developer experience.
 
-## 📬 Let's connect
+## Let's connect!
 
 I'm interested in engineering opportunities and collaborations where I can contribute across software delivery, architecture, cloud infrastructure and production ownership.
 
