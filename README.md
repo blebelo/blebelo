@@ -157,9 +157,7 @@ Technologies I've used across professional work, projects and engineering practi
   
   <br />
   
-  <a href="https://github.com/blebelo">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=blebelo&bg_color=0d1117&color=c9d1d9&line=f0b429&point=f0b429&area=true&hide_border=true&custom_title=Benny%27s%20Contribution%20Graph" alt="Benny's GitHub contribution graph" />
-  </a>
+[![trophy](https://github-profile-trophy.vercel.app/?username=blebelo&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
