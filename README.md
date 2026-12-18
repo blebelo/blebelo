@@ -189,4 +189,4 @@ I'm interested in engineering opportunities and collaborations where I can contr
   <a href="https://github.com/blebelo"><img src="https://img.shields.io/badge/GitHub-Explore_projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub"></a>
 </p>
 
-<p align="center"><em>Build with purpose. Own the outcome. Keep learning.</em></p>
+<p align="center"><em>I Build with purpose, own the outcome & keep learning.</em></p>
