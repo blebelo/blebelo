@@ -147,17 +147,19 @@ Technologies I've used across professional work, projects and engineering practi
   <img src="https://streak-stats.demolab.com?user=blebelo&hide_border=true&theme=transparent" alt="GitHub contribution streak">
 </a>
 
-<a href="https://github.com/blebelo">
-  <img src="https://github-profile-trophy.vercel.app/?username=blebelo&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=4&rank=SSS,SS,S,AAA,AA,A,B" alt="GitHub profile trophies">
-</a>
-
 </div>
 
 <div align="center">
 
 <a href="https://github.com/blebelo">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=blebelo&bg_color=0d1117&color=c9d1d9&line=f0b429&point=f0b429&area=true&hide_border=true&custom_title=Benny's%20Contribution%20Graph" alt="Benny's GitHub contribution graph">
-</a>
+  <img src="https://github-profile-trophy.vercel.app/?username=blebelo&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=4&rank=SSS,SS,S,AAA,AA,A,B" alt="GitHub profile trophies" />
+  </a>
+  
+  <br />
+  
+  <a href="https://github.com/blebelo">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=blebelo&bg_color=0d1117&color=c9d1d9&line=f0b429&point=f0b429&area=true&hide_border=true&custom_title=Benny%27s%20Contribution%20Graph" alt="Benny's GitHub contribution graph" />
+  </a>
 
 </div>
 
