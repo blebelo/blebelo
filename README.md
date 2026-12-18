@@ -24,7 +24,7 @@ From discovery and architecture to implementation, infrastructure, deployment an
 
 ---
 
-## 👋 About me
+## About me
 
 I'm a South African software engineer with a systems-oriented approach to building technology. My work spans **software engineering, technical consulting, solution design, cloud and DevOps, integrations, and operational ownership**.
 
