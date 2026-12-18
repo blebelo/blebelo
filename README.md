@@ -157,7 +157,7 @@ Technologies I've used across professional work, projects and engineering practi
   
   <br />
   
-[![trophy](https://github-profile-trophy.vercel.app/?username=blebelo&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
+[![trophy](https://github-profile-trophy.vercel.app/?username=blebelo&theme=onedark)](https://github.com/blebelo/github-profile-trophy)
 
 </div>
 
