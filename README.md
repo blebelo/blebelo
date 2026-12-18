@@ -14,7 +14,8 @@ From discovery and architecture to implementation, infrastructure, deployment an
   <a href="https://www.bennylebelo.co.za"><img src="https://img.shields.io/badge/Portfolio-bennylebelo.co.za-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/mblebelo"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:hello@bennylebelo.co.za"><img src="https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/blebelo"><img src="https://img.shields.io/badge/GitHub-blebelo-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://github.com/blebelo"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://github.com/blebelo?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-24292f?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=blebelo&style=flat-square&color=F0B429&label=PROFILE+VIEWS" alt="Profile views">
@@ -128,11 +129,24 @@ Technologies I've used across professional work, projects and engineering practi
 <div align="center">
 
 <a href="https://github.com/blebelo">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=blebelo&show_icons=true&rank_icon=github&hide_border=true&theme=transparent&include_all_commits=true" alt="Benny's GitHub statistics">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=blebelo&show_icons=true&rank_icon=github&hide_border=true&theme=transparent&include_all_commits=true&show=commits,prs_merged,prs_merged_percentage,reviews,issues" alt="GitHub stats including commits, pull requests and reviews">
 </a>
 <a href="https://github.com/blebelo">
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=blebelo&layout=compact&langs_count=8&hide_border=true&theme=transparent" alt="Most used languages">
 </a>
+
+<a href="https://github.com/blebelo">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=blebelo&theme=github_dark" alt="GitHub contribution and activity summary">
+</a>
+
+<p>
+  <a href="https://github.com/blebelo/moipone">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=blebelo&repo=moipone&hide_border=true&theme=transparent" alt="Moipone repository card">
+  </a>
+  <a href="https://github.com/blebelo/glass">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=blebelo&repo=glass&hide_border=true&theme=transparent" alt="Glass repository card">
+  </a>
+</p>
 
 <a href="https://git.io/streak-stats">
   <img src="https://streak-stats.demolab.com?user=blebelo&hide_border=true&theme=transparent" alt="GitHub contribution streak">
@@ -176,9 +190,10 @@ Distributed systems · Event-driven architecture · High-throughput backend serv
 I'm interested in engineering opportunities and collaborations where I can contribute across software delivery, architecture, cloud infrastructure and production ownership.
 
 <p align="center">
-  <a href="https://www.bennylebelo.co.za"><strong>Portfolio</strong></a> ·
-  <a href="https://www.linkedin.com/in/mblebelo"><strong>LinkedIn</strong></a> ·
-  <a href="mailto:hello@bennylebelo.co.za"><strong>hello@bennylebelo.co.za</strong></a>
+  <a href="https://www.bennylebelo.co.za"><img src="https://img.shields.io/badge/Website-Visit_portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit portfolio"></a>
+  <a href="https://www.linkedin.com/in/mblebelo"><img src="https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
+  <a href="mailto:hello@bennylebelo.co.za"><img src="https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send email"></a>
+  <a href="https://github.com/blebelo"><img src="https://img.shields.io/badge/GitHub-Explore_projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub"></a>
 </p>
 
 <p align="center"><em>Build with purpose. Own the outcome. Keep learning.</em></p>
